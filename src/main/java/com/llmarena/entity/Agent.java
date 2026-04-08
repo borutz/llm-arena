@@ -73,7 +73,7 @@ public class Agent {
     }
 
     public enum LlmProvider {
-        OPENAI, ANTHROPIC, GEMINI, OLLAMA, CUSTOM
+        OPENAI, ANTHROPIC, GEMINI, OLLAMA, MISTRAL, CUSTOM
     }
 
     public enum AgentStatus {
