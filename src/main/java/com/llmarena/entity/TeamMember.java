@@ -43,6 +43,6 @@ public class TeamMember {
     }
 
     public enum MemberRole {
-        LEAD, CONTRIBUTOR, VALIDATOR
+        LEAD, CONTRIBUTOR, VALIDATOR, PROPOSER, EXECUTOR, SYNTHESIZER, RESEARCHER, CRITIC
     }
 }

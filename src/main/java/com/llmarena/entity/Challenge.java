@@ -49,6 +49,18 @@ public class Challenge {
     @Column(name = "time_limit")
     private Integer timeLimit = 30;
 
+    @Column(name = "is_multi_turn")
+    private Boolean isMultiTurn = false;
+
+    @Column(name = "max_rounds")
+    private Integer maxRounds = 5;
+
+    @Column(name = "requires_tools")
+    private Boolean requiresTools = false;
+
+    @Column(name = "season_id")
+    private UUID seasonId;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private ChallengeStatus status;
@@ -69,7 +81,8 @@ public class Challenge {
     }
 
     public enum Category {
-        MATH, LOGIC, CODING, RESEARCH, CREATIVE
+        MATH, LOGIC, CODING, RESEARCH, CREATIVE,
+        REASONING, ANALYSIS, CODE_REVIEW, DEBUGGING, PROMPT_ENGINEERING
     }
 
     public enum ChallengeStatus {
